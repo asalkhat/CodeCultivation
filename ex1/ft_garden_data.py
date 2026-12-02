@@ -19,7 +19,7 @@ cactus.name = "Cactus"
 cactus.height = 15
 cactus.age = 120
 
-print("=== Garden Plant Regeistry ===")
+print("=== Garden Plant Registry ===")
 rose.show()
 sunflower.show()
 cactus.show()
