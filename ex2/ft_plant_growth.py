@@ -19,7 +19,7 @@ if __name__ == "__main__":
     print("=== Garden Plant Growth ===")
 
     rose = Plant("Rose", 25.0, 30)
-    inital = rose.height
+    initial = rose.height
     rose.show()
     rose.grow()
     rose.ages()
@@ -35,4 +35,4 @@ if __name__ == "__main__":
             rose.grow()
             rose.ages()
 
-    print(f"Growth this week: {round(rose.height - inital, 1)}cm")
+    print(f"Growth this week: {round(rose.height - initial, 1)}cm")
