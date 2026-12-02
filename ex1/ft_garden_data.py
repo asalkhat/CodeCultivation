@@ -1,25 +1,21 @@
 class Plant:
-    def show(display):
-        print(f"{display.name}:  {display.height}cm, {display.age} days old")
+
+    def __init__(self, name: str, height: int, age: int):
+        self.name = name
+        self.height = height
+        self.age = age
+
+    def show(self):
+        print(f"{self.name}:  {self.height}cm, {self.age} days old")
 
 
-rose = Plant()
-sunflower = Plant()
-cactus = Plant()
+if __name__ == "__main__":
 
-rose.name = "Rose"
-rose.height = 25
-rose.age = 30
+    rose = Plant("Rose", 25, 30)
+    sunflower = Plant("Sunflower", 50, 45)
+    cactus = Plant("Cactus", 15, 120)
 
-sunflower.name = "Sunflower"
-sunflower.height = 80
-sunflower.age = 45
-
-cactus.name = "Cactus"
-cactus.height = 15
-cactus.age = 120
-
-print("=== Garden Plant Registry ===")
-rose.show()
-sunflower.show()
-cactus.show()
+    print("=== Garden Plant Registry ===")
+    rose.show()
+    sunflower.show()
+    cactus.show()
