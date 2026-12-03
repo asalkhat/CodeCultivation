@@ -55,5 +55,5 @@ if __name__ == "__main__":
 
     print("\n")
 
-    print(f"Current state: ", end=" ")
+    print("Current state: ", end=" ")
     rose.show()
