@@ -1,6 +1,3 @@
-#!/usr/bin/env python3
-
-
 class Plant:
     def __init__(self, name: str, height: float, age: int) -> None:
         self.name = name
@@ -12,15 +9,25 @@ class Plant:
 
 
 if __name__ == "__main__":
-    plants: list[Plant] = [
-        Plant("Rose", 25.0, 30),
-        Plant("Oak", 200.0, 365),
-        Plant("Cactus", 5.0, 90),
-        Plant("Sunflower", 80.0, 45),
-        Plant("Fern", 15.0, 120),
-    ]
+    rose: Plant = Plant("Rose", 25.0, 30)
+    oak: Plant = Plant("Oak", 200.0, 365)
+    cactus: Plant = Plant("Cactus", 5.0, 90)
+    sunflower: Plant = Plant("Sunflower", 80.0, 45)
+    fern: Plant = Plant("Fern", 15.0, 120)
 
     print("=== Plant Factory Output ===")
-    for plant in plants:
-        print("Created: ", end="")
-        plant.show()
+
+    print("Created: ", end="")
+    rose.show()
+
+    print("Created: ", end="")
+    oak.show()
+
+    print("Created: ", end="")
+    cactus.show()
+
+    print("Created: ", end="")
+    sunflower.show()
+
+    print("Created: ", end="")
+    fern.show()

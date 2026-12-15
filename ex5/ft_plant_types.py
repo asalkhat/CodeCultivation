@@ -1,6 +1,3 @@
-#!/usr/bin/env python3
-
-
 class Plant:
     def __init__(self, name: str, height: float, age: int) -> None:
         self._name = name
@@ -69,8 +66,9 @@ class Vegetable(Plant):
         name: str,
         height: float,
         age: int,
-        harvest_season: str,
+        harvest_season: str
     ) -> None:
+
         super().__init__(name, height, age)
         self._harvest_season = harvest_season
         self._nutritional_value = 0
@@ -109,7 +107,7 @@ if __name__ == "__main__":
     print(f"\n=== {type(tomato).__name__}")
     tomato.show()
     print("[make tomato grow and age for 20 days]")
-    for _ in range(20):
+    for i in range(20):
         tomato.grow()
         tomato.age()
     tomato.show()
